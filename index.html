@@ -56,22 +56,477 @@
     <main>
         <!-- Home/Hero Section -->
         <section id="home" class="hero-section">
-            <!-- Content will be added here -->
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="hero-content">
+                            <h1 class="display-4 fw-bold mb-4">
+                                Hi, I'm a <span class="text-gold">Full-Stack Developer</span>
+                            </h1>
+                            <p class="lead mb-4">
+                                Passionate about creating interactive, responsive, and user-friendly web applications. 
+                                Specializing in HTML, CSS, JavaScript, and modern web frameworks.
+                            </p>
+                            <div class="skills-showcase mb-4">
+                                <span class="badge bg-gold text-dark me-2 mb-2">HTML5</span>
+                                <span class="badge bg-gold text-dark me-2 mb-2">CSS3</span>
+                                <span class="badge bg-gold text-dark me-2 mb-2">JavaScript</span>
+                                <span class="badge bg-gold text-dark me-2 mb-2">Bootstrap</span>
+                            </div>
+                            <div class="hero-buttons">
+                                <a href="#fullstack" class="btn btn-gold btn-lg me-3">Learn More</a>
+                                <a href="#contact" class="btn btn-outline-light btn-lg">Contact Me</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 text-center">
+                        <div class="hero-image">
+                            <i class="fas fa-code fa-10x text-gold mb-3"></i>
+                            <div class="floating-elements">
+                                <div class="floating-element" style="--delay: 0s;">
+                                    <i class="fab fa-html5 text-danger"></i>
+                                </div>
+                                <div class="floating-element" style="--delay: 1s;">
+                                    <i class="fab fa-css3-alt text-primary"></i>
+                                </div>
+                                <div class="floating-element" style="--delay: 2s;">
+                                    <i class="fab fa-js-square text-warning"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
 
         <!-- Full Stack Development Section -->
         <section id="fullstack" class="section">
-            <!-- Content will be added here -->
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12 text-center mb-5">
+                        <h2 class="display-5 fw-bold text-gold mb-3">What is Full Stack Development?</h2>
+                        <p class="lead">Understanding the complete web development ecosystem</p>
+                    </div>
+                </div>
+                
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="fullstack-content">
+                            <h3 class="h4 mb-4">Complete Web Development Solution</h3>
+                            <p class="mb-4">
+                                Full-stack development encompasses both front-end and back-end development, 
+                                allowing developers to work on all aspects of a web application. This includes 
+                                user interface design, server-side logic, database management, and everything in between.
+                            </p>
+                            
+                            <div class="tech-stack mb-4">
+                                <h4 class="h5 mb-3">Technology Stack</h4>
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="tech-category">
+                                            <h5 class="text-gold">Frontend</h5>
+                                            <ul class="list-unstyled">
+                                                <li><i class="fas fa-check text-success me-2"></i>HTML5 & CSS3</li>
+                                                <li><i class="fas fa-check text-success me-2"></i>JavaScript (ES6+)</li>
+                                                <li><i class="fas fa-check text-success me-2"></i>Bootstrap Framework</li>
+                                                <li><i class="fas fa-check text-success me-2"></i>Responsive Design</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="tech-category">
+                                            <h5 class="text-gold">Backend</h5>
+                                            <ul class="list-unstyled">
+                                                <li><i class="fas fa-check text-success me-2"></i>Server-side Logic</li>
+                                                <li><i class="fas fa-check text-success me-2"></i>API Development</li>
+                                                <li><i class="fas fa-check text-success me-2"></i>Database Management</li>
+                                                <li><i class="fas fa-check text-success me-2"></i>Security & Authentication</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <button class="btn btn-gold" id="learnMoreBtn">
+                                <i class="fas fa-plus me-2"></i>Learn More
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6">
+                        <div class="timeline-container">
+                            <div class="timeline">
+                                <div class="timeline-item" data-step="1">
+                                    <div class="timeline-marker">
+                                        <i class="fas fa-code"></i>
+                                    </div>
+                                    <div class="timeline-content">
+                                        <h5>Frontend Development</h5>
+                                        <p>Creating user interfaces with HTML, CSS, and JavaScript</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="timeline-item" data-step="2">
+                                    <div class="timeline-marker">
+                                        <i class="fas fa-server"></i>
+                                    </div>
+                                    <div class="timeline-content">
+                                        <h5>Backend Development</h5>
+                                        <p>Building server-side logic and APIs</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="timeline-item" data-step="3">
+                                    <div class="timeline-marker">
+                                        <i class="fas fa-database"></i>
+                                    </div>
+                                    <div class="timeline-content">
+                                        <h5>Database Management</h5>
+                                        <p>Designing and managing data structures</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="timeline-item" data-step="4">
+                                    <div class="timeline-marker">
+                                        <i class="fas fa-rocket"></i>
+                                    </div>
+                                    <div class="timeline-content">
+                                        <h5>Deployment</h5>
+                                        <p>Launching and maintaining applications</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Additional Details (Hidden by default) -->
+                <div class="row mt-5" id="additionalDetails" style="display: none;">
+                    <div class="col-lg-12">
+                        <div class="card bg-light">
+                            <div class="card-body">
+                                <h4 class="card-title text-gold">Why Full Stack Development?</h4>
+                                <div class="row">
+                                    <div class="col-md-4">
+                                        <div class="benefit-item text-center p-3">
+                                            <i class="fas fa-users fa-3x text-gold mb-3"></i>
+                                            <h5>Versatility</h5>
+                                            <p>Handle both client and server-side development</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="benefit-item text-center p-3">
+                                            <i class="fas fa-lightbulb fa-3x text-gold mb-3"></i>
+                                            <h5>Problem Solving</h5>
+                                            <p>Understand the complete system architecture</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="benefit-item text-center p-3">
+                                            <i class="fas fa-chart-line fa-3x text-gold mb-3"></i>
+                                            <h5>Career Growth</h5>
+                                            <p>More opportunities and higher earning potential</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
 
         <!-- HTML Section -->
         <section id="html" class="section">
-            <!-- Content will be added here -->
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12 text-center mb-5">
+                        <h2 class="display-5 fw-bold text-gold mb-3">HTML Mastery</h2>
+                        <p class="lead">Building the foundation of web development with semantic HTML</p>
+                    </div>
+                </div>
+                
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="html-examples">
+                            <h3 class="h4 mb-4">HTML Elements Showcase</h3>
+                            
+                            <div class="example-item mb-4">
+                                <h5 class="text-gold mb-2">Forms & Inputs</h5>
+                                <div class="code-example">
+                                    <pre><code>&lt;form&gt;
+    &lt;input type="text" placeholder="Name"&gt;
+    &lt;input type="email" placeholder="Email"&gt;
+    &lt;button type="submit"&gt;Submit&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+                                </div>
+                            </div>
+                            
+                            <div class="example-item mb-4">
+                                <h5 class="text-gold mb-2">Tables</h5>
+                                <div class="code-example">
+                                    <pre><code>&lt;table&gt;
+    &lt;thead&gt;
+        &lt;tr&gt;&lt;th&gt;Name&lt;/th&gt;&lt;th&gt;Age&lt;/th&gt;&lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+        &lt;tr&gt;&lt;td&gt;John&lt;/td&gt;&lt;td&gt;25&lt;/td&gt;&lt;/tr&gt;
+    &lt;/tbody&gt;
+&lt;/table&gt;</code></pre>
+                                </div>
+                            </div>
+                            
+                            <div class="example-item mb-4">
+                                <h5 class="text-gold mb-2">Lists</h5>
+                                <div class="code-example">
+                                    <pre><code>&lt;ul&gt;
+    &lt;li&gt;Unordered item 1&lt;/li&gt;
+    &lt;li&gt;Unordered item 2&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;ol&gt;
+    &lt;li&gt;Ordered item 1&lt;/li&gt;
+    &lt;li&gt;Ordered item 2&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6">
+                        <div class="html-editor">
+                            <h3 class="h4 mb-4">Interactive HTML Editor</h3>
+                            <p class="mb-3">Try editing the HTML code below and see the live preview:</p>
+                            
+                            <div class="editor-container">
+                                <div class="editor-header">
+                                    <span class="editor-title">HTML Code</span>
+                                    <button class="btn btn-sm btn-gold" id="resetHtmlBtn">
+                                        <i class="fas fa-undo me-1"></i>Reset
+                                    </button>
+                                </div>
+                                <textarea id="htmlCodeEditor" class="form-control" rows="8" placeholder="Enter your HTML code here...">&lt;h1&gt;Hello World!&lt;/h1&gt;
+&lt;p&gt;This is a paragraph with &lt;strong&gt;bold text&lt;/strong&gt; and &lt;em&gt;italic text&lt;/em&gt;.&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;List item 1&lt;/li&gt;
+    &lt;li&gt;List item 2&lt;/li&gt;
+&lt;/ul&gt;</textarea>
+                            </div>
+                            
+                            <div class="preview-container mt-3">
+                                <div class="preview-header">
+                                    <span class="preview-title">Live Preview</span>
+                                </div>
+                                <div id="htmlPreview" class="preview-content">
+                                    <!-- Preview content will be rendered here -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="row mt-5">
+                    <div class="col-lg-12">
+                        <div class="html-templates">
+                            <h4 class="text-center text-gold mb-4">Quick HTML Templates</h4>
+                            <div class="row">
+                                <div class="col-md-4">
+                                    <div class="template-card" data-template="basic">
+                                        <div class="card h-100">
+                                            <div class="card-body text-center">
+                                                <i class="fas fa-file-code fa-3x text-gold mb-3"></i>
+                                                <h5 class="card-title">Basic Structure</h5>
+                                                <p class="card-text">Simple HTML page with header and content</p>
+                                                <button class="btn btn-outline-gold btn-sm">Use Template</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="template-card" data-template="form">
+                                        <div class="card h-100">
+                                            <div class="card-body text-center">
+                                                <i class="fas fa-wpforms fa-3x text-gold mb-3"></i>
+                                                <h5 class="card-title">Contact Form</h5>
+                                                <p class="card-text">Complete contact form with validation</p>
+                                                <button class="btn btn-outline-gold btn-sm">Use Template</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="template-card" data-template="table">
+                                        <div class="card h-100">
+                                            <div class="card-body text-center">
+                                                <i class="fas fa-table fa-3x text-gold mb-3"></i>
+                                                <h5 class="card-title">Data Table</h5>
+                                                <p class="card-text">Responsive table with sample data</p>
+                                                <button class="btn btn-outline-gold btn-sm">Use Template</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
 
         <!-- CSS Section -->
         <section id="css" class="section">
-            <!-- Content will be added here -->
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12 text-center mb-5">
+                        <h2 class="display-5 fw-bold text-gold mb-3">CSS Mastery</h2>
+                        <p class="lead">Understanding layout, animations, and responsive design</p>
+                    </div>
+                </div>
+                
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="css-concepts">
+                            <h3 class="h4 mb-4">CSS Concepts & Layouts</h3>
+                            
+                            <div class="concept-item mb-4">
+                                <h5 class="text-gold mb-2">Box Model</h5>
+                                <p class="mb-3">The CSS box model consists of content, padding, border, and margin. Each element creates a box that can be styled independently.</p>
+                                <div class="box-model-diagram">
+                                    <div class="box-model-content">Content</div>
+                                    <div class="box-model-padding">Padding</div>
+                                    <div class="box-model-border">Border</div>
+                                    <div class="box-model-margin">Margin</div>
+                                </div>
+                            </div>
+                            
+                            <div class="concept-item mb-4">
+                                <h5 class="text-gold mb-2">Flexbox</h5>
+                                <p class="mb-3">Flexbox provides a more efficient way to distribute space and align items in a container.</p>
+                                <div class="flexbox-demo">
+                                    <div class="flex-container">
+                                        <div class="flex-item">1</div>
+                                        <div class="flex-item">2</div>
+                                        <div class="flex-item">3</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="concept-item mb-4">
+                                <h5 class="text-gold mb-2">CSS Grid</h5>
+                                <p class="mb-3">CSS Grid is a powerful layout system that allows you to create complex web layouts with rows and columns.</p>
+                                <div class="grid-demo">
+                                    <div class="grid-container">
+                                        <div class="grid-item">A</div>
+                                        <div class="grid-item">B</div>
+                                        <div class="grid-item">C</div>
+                                        <div class="grid-item">D</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6">
+                        <div class="css-interactive">
+                            <h3 class="h4 mb-4">Interactive Box Model Demo</h3>
+                            <p class="mb-3">Adjust the values below to see how CSS properties affect the box model:</p>
+                            
+                            <div class="box-model-controls">
+                                <div class="control-group mb-3">
+                                    <label for="contentWidth" class="form-label">Content Width:</label>
+                                    <input type="range" id="contentWidth" class="form-range" min="100" max="300" value="200">
+                                    <span class="control-value">200px</span>
+                                </div>
+                                
+                                <div class="control-group mb-3">
+                                    <label for="contentHeight" class="form-label">Content Height:</label>
+                                    <input type="range" id="contentHeight" class="form-range" min="50" max="200" value="100">
+                                    <span class="control-value">100px</span>
+                                </div>
+                                
+                                <div class="control-group mb-3">
+                                    <label for="paddingValue" class="form-label">Padding:</label>
+                                    <input type="range" id="paddingValue" class="form-range" min="0" max="50" value="20">
+                                    <span class="control-value">20px</span>
+                                </div>
+                                
+                                <div class="control-group mb-3">
+                                    <label for="borderValue" class="form-label">Border:</label>
+                                    <input type="range" id="borderValue" class="form-range" min="0" max="20" value="5">
+                                    <span class="control-value">5px</span>
+                                </div>
+                                
+                                <div class="control-group mb-3">
+                                    <label for="marginValue" class="form-label">Margin:</label>
+                                    <input type="range" id="marginValue" class="form-range" min="0" max="50" value="15">
+                                    <span class="control-value">15px</span>
+                                </div>
+                            </div>
+                            
+                            <div class="interactive-box-container">
+                                <div id="interactiveBox" class="interactive-box">
+                                    <div class="box-content">Content</div>
+                                </div>
+                            </div>
+                            
+                            <div class="box-properties mt-3">
+                                <h6 class="text-gold">Box Properties:</h6>
+                                <div class="properties-grid">
+                                    <div class="property-item">
+                                        <span class="property-label">Width:</span>
+                                        <span id="totalWidth" class="property-value">250px</span>
+                                    </div>
+                                    <div class="property-item">
+                                        <span class="property-label">Height:</span>
+                                        <span id="totalHeight" class="property-value">150px</span>
+                                    </div>
+                                    <div class="property-item">
+                                        <span class="property-label">Total Area:</span>
+                                        <span id="totalArea" class="property-value">37,500px²</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="row mt-5">
+                    <div class="col-lg-12">
+                        <div class="css-animations">
+                            <h4 class="text-center text-gold mb-4">CSS Animations & Transitions</h4>
+                            <div class="row">
+                                <div class="col-md-4">
+                                    <div class="animation-demo">
+                                        <div class="rotating-box">
+                                            <i class="fas fa-cube fa-2x text-gold"></i>
+                                        </div>
+                                        <h6 class="mt-3">Rotating Box</h6>
+                                        <p class="text-muted">Continuous rotation animation</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="animation-demo">
+                                        <div class="bouncing-ball">
+                                            <i class="fas fa-circle fa-2x text-gold"></i>
+                                        </div>
+                                        <h6 class="mt-3">Bouncing Ball</h6>
+                                        <p class="text-muted">Bounce effect with easing</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="animation-demo">
+                                        <div class="pulse-element">
+                                            <i class="fas fa-heart fa-2x text-gold"></i>
+                                        </div>
+                                        <h6 class="mt-3">Pulse Effect</h6>
+                                        <p class="text-muted">Scale and opacity changes</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
 
         <!-- Bootstrap Section -->

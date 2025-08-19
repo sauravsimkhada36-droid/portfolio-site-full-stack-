@@ -1,0 +1,79 @@
+{
+  "assignmentTitle": "CET138 Full Stack Development - Assignment 1",
+  "course": "CET138 Full Stack Development",
+  "goal": "To create a portfolio website showcasing understanding of HTML, CSS, JavaScript, and Bootstrap. The portfolio will consist of five sections, each demonstrating knowledge of a core full-stack development topic, with interactive features and smooth animations.",
+  "technologies": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap"
+  ],
+  "sections": [
+    {
+      "title": "What is Full Stack Development?",
+      "description": "This section will explain what full-stack development is, including the distinction between frontend, backend, and database technologies. It will provide an overview of common tools used in full-stack development.",
+      "features": [
+        "Text explanation of full-stack development",
+        "Interactive timeline with CSS animations",
+        "JavaScript toggle to reveal more detailed information"
+      ]
+    },
+    {
+      "title": "HTML",
+      "description": "Demonstrate knowledge of HTML by showcasing basic HTML structure, forms, tables, and lists. Provide a live code editor to allow the user to preview HTML code in real-time.",
+      "features": [
+        "HTML code examples (forms, tables, links)",
+        "Interactive HTML editor with live preview using JavaScript",
+        "CSS animations for code examples"
+      ]
+    },
+    {
+      "title": "CSS",
+      "description": "Showcase CSS skills by demonstrating layout techniques such as Flexbox, Grid, and the box model. This section will allow the user to adjust the size of elements dynamically to see how CSS properties affect the layout.",
+      "features": [
+        "CSS box model demonstration with interactive controls (padding, margin, border)",
+        "Responsive layout using Bootstrap",
+        "Hover effects and smooth transitions using CSS"
+      ]
+    },
+    {
+      "title": "Bootstrap Framework",
+      "description": "This section will highlight the Bootstrap framework's features, including grid systems, components (cards, buttons), and utilities. It will demonstrate how Bootstrap can be used to build responsive, modern web pages.",
+      "features": [
+        "Responsive layout using Bootstrap's grid system",
+        "Bootstrap components like cards, buttons, and modals",
+        "Customizing Bootstrap with CSS for a personal touch"
+      ]
+    },
+    {
+      "title": "JavaScript",
+      "description": "Demonstrate JavaScript functionality by implementing dynamic features such as a dark/light mode toggle, form validation, and DOM manipulation. This section will showcase how JavaScript interacts with the DOM to create interactive web pages.",
+      "features": [
+        "Dark/light mode toggle with smooth transition",
+        "Form validation with JavaScript",
+        "DOM manipulation for interactive content"
+      ]
+    }
+  ],
+  "assignmentRequirements": {
+    "responsiveness": "Ensure the portfolio is fully responsive using Bootstrap’s grid system. The website should look good on mobile, tablet, and desktop devices.",
+    "animations": "Include smooth animations for elements like text, images, buttons, and modals using CSS animations and transitions. Ensure animations do not disrupt the user experience and are subtle.",
+    "interactivity": "The website should have dynamic interactivity, such as showing/hiding content, real-time code previews, and form validation. These interactions should be implemented using JavaScript."
+  },
+  "submissionDetails": {
+    "submissionPlatform": "Canvas Virtual Learning Environment",
+    "requirements": "Provide a public link to the portfolio site. Ensure that all interactive features are working correctly before submission. No modifications should be made after the deadline."
+  },
+  "gradingCriteria": {
+    "What is Full Stack Development": "Demonstrates a full understanding with clear, detailed explanations.",
+    "HTML": "Demonstrates a solid understanding of HTML elements, structure, and syntax with real examples.",
+    "CSS": "Shows understanding of CSS layout techniques (box model, Flexbox, Grid) and includes interactive examples.",
+    "Bootstrap": "Demonstrates understanding of Bootstrap's responsive design principles and components.",
+    "JavaScript": "Demonstrates proficiency in JavaScript for interactivity and dynamic content."
+  },
+  "userExperience": {
+    "codeQuality": "Ensure all code is clean, well-commented, and follows best practices.",
+    "crossBrowserCompatibility": "Test the website across multiple browsers (Chrome, Firefox, Safari) to ensure it works seamlessly.",
+    "performanceOptimization": "Optimize images, minimize file sizes, and make sure the website loads quickly and efficiently."
+  }
+}
