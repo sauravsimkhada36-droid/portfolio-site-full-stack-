@@ -531,17 +531,436 @@
 
         <!-- Bootstrap Section -->
         <section id="bootstrap" class="section">
-            <!-- Content will be added here -->
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12 text-center mb-5">
+                        <h2 class="display-5 fw-bold text-gold mb-3">Bootstrap Framework</h2>
+                        <p class="lead">Building responsive, modern web applications with Bootstrap components</p>
+                    </div>
+                </div>
+                
+                <!-- Bootstrap Components Showcase -->
+                <div class="row mb-5">
+                    <div class="col-lg-12">
+                        <h3 class="h4 text-center text-gold mb-4">Bootstrap Components</h3>
+                        <div class="row">
+                            <div class="col-md-4 mb-4">
+                                <div class="card h-100 bootstrap-card">
+                                    <div class="card-body text-center">
+                                        <i class="fas fa-mobile-alt fa-3x text-gold mb-3"></i>
+                                        <h5 class="card-title">Responsive Design</h5>
+                                        <p class="card-text">Built-in responsive grid system that adapts to any screen size.</p>
+                                        <a href="#" class="btn btn-gold btn-sm" data-bs-toggle="modal" data-bs-target="#responsiveModal">Learn More</a>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-md-4 mb-4">
+                                <div class="card h-100 bootstrap-card">
+                                    <div class="card-body text-center">
+                                        <i class="fas fa-puzzle-piece fa-3x text-gold mb-3"></i>
+                                        <h5 class="card-title">Pre-built Components</h5>
+                                        <p class="card-text">Extensive library of ready-to-use UI components and utilities.</p>
+                                        <a href="#" class="btn btn-gold btn-sm" data-bs-toggle="modal" data-bs-target="#componentsModal">Learn More</a>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-md-4 mb-4">
+                                <div class="card h-100 bootstrap-card">
+                                    <div class="card-body text-center">
+                                        <i class="fas fa-paint-brush fa-3x text-gold mb-3"></i>
+                                        <h5 class="card-title">Customizable</h5>
+                                        <p class="card-text">Easy to customize with CSS variables and utility classes.</p>
+                                        <a href="#" class="btn btn-gold btn-sm" data-bs-toggle="modal" data-bs-target="#customModal">Learn More</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Bootstrap Carousel -->
+                <div class="row mb-5">
+                    <div class="col-lg-12">
+                        <h3 class="h4 text-center text-gold mb-4">Project Gallery Carousel</h3>
+                        <div id="projectCarousel" class="carousel slide" data-bs-ride="carousel">
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#projectCarousel" data-bs-slide-to="0" class="active"></button>
+                                <button type="button" data-bs-target="#projectCarousel" data-bs-slide-to="1"></button>
+                                <button type="button" data-bs-target="#projectCarousel" data-bs-slide-to="2"></button>
+                            </div>
+                            
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <div class="carousel-content">
+                                        <div class="row align-items-center">
+                                            <div class="col-md-6">
+                                                <div class="project-image">
+                                                    <i class="fas fa-laptop-code fa-10x text-gold"></i>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="project-details">
+                                                    <h4>E-Commerce Website</h4>
+                                                    <p class="mb-3">A fully responsive e-commerce platform built with Bootstrap, featuring shopping cart functionality, user authentication, and payment integration.</p>
+                                                    <div class="tech-badges mb-3">
+                                                        <span class="badge bg-gold text-dark me-2">HTML5</span>
+                                                        <span class="badge bg-gold text-dark me-2">CSS3</span>
+                                                        <span class="badge bg-gold text-dark me-2">Bootstrap</span>
+                                                        <span class="badge bg-gold text-dark">JavaScript</span>
+                                                    </div>
+                                                    <button class="btn btn-outline-gold">View Project</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="carousel-item">
+                                    <div class="carousel-content">
+                                        <div class="row align-items-center">
+                                            <div class="col-md-6">
+                                                <div class="project-image">
+                                                    <i class="fas fa-blog fa-10x text-gold"></i>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="project-details">
+                                                    <h4>Blog Platform</h4>
+                                                    <p class="mb-3">A modern blog platform with content management system, featuring responsive design, comment system, and social media integration.</p>
+                                                    <div class="tech-badges mb-3">
+                                                        <span class="badge bg-gold text-dark me-2">React</span>
+                                                        <span class="badge bg-gold text-dark me-2">Bootstrap</span>
+                                                        <span class="badge bg-gold text-dark me-2">Node.js</span>
+                                                        <span class="badge bg-gold text-dark">MongoDB</span>
+                                                    </div>
+                                                    <button class="btn btn-outline-gold">View Project</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="carousel-item">
+                                    <div class="carousel-content">
+                                        <div class="row align-items-center">
+                                            <div class="col-md-6">
+                                                <div class="project-image">
+                                                    <i class="fas fa-chart-line fa-10x text-gold"></i>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="project-details">
+                                                    <h4>Analytics Dashboard</h4>
+                                                    <p class="mb-3">Real-time analytics dashboard with interactive charts, data visualization, and reporting features built with modern web technologies.</p>
+                                                    <div class="tech-badges mb-3">
+                                                        <span class="badge bg-gold text-dark me-2">Vue.js</span>
+                                                        <span class="badge bg-gold text-dark me-2">Bootstrap</span>
+                                                        <span class="badge bg-gold text-dark me-2">Chart.js</span>
+                                                        <span class="badge bg-gold text-dark">API</span>
+                                                    </div>
+                                                    <button class="btn btn-outline-gold">View Project</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <button class="carousel-control-prev" type="button" data-bs-target="#projectCarousel" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#projectCarousel" data-bs-slide="next">
+                                <span class="carousel-control-next-icon"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Bootstrap Grid System Demo -->
+                <div class="row">
+                    <div class="col-lg-12">
+                        <h3 class="h4 text-center text-gold mb-4">Bootstrap Grid System</h3>
+                        <div class="grid-demo-container">
+                            <div class="row mb-3">
+                                <div class="col-12">
+                                    <div class="grid-demo-item">col-12</div>
+                                </div>
+                            </div>
+                            <div class="row mb-3">
+                                <div class="col-6">
+                                    <div class="grid-demo-item">col-6</div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="grid-demo-item">col-6</div>
+                                </div>
+                            </div>
+                            <div class="row mb-3">
+                                <div class="col-4">
+                                    <div class="grid-demo-item">col-4</div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="grid-demo-item">col-4</div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="grid-demo-item">col-4</div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-sm-6 col-md-4 col-lg-3">
+                                    <div class="grid-demo-item">Responsive</div>
+                                </div>
+                                <div class="col-sm-6 col-md-4 col-lg-3">
+                                    <div class="grid-demo-item">Responsive</div>
+                                </div>
+                                <div class="col-sm-6 col-md-4 col-lg-3">
+                                    <div class="grid-demo-item">Responsive</div>
+                                </div>
+                                <div class="col-sm-6 col-md-4 col-lg-3">
+                                    <div class="grid-demo-item">Responsive</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
 
         <!-- JavaScript Section -->
         <section id="javascript" class="section">
-            <!-- Content will be added here -->
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12 text-center mb-5">
+                        <h2 class="display-5 fw-bold text-gold mb-3">JavaScript Mastery</h2>
+                        <p class="lead">Creating dynamic, interactive web experiences with modern JavaScript</p>
+                    </div>
+                </div>
+                
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="js-features">
+                            <h3 class="h4 mb-4">JavaScript Features</h3>
+                            
+                            <!-- Dark/Light Mode Toggle -->
+                            <div class="feature-item mb-4">
+                                <h5 class="text-gold mb-3">Dark/Light Mode Toggle</h5>
+                                <p class="mb-3">Switch between dark and light themes with smooth transitions.</p>
+                                <div class="theme-toggle-container">
+                                    <button id="themeToggle" class="btn btn-gold theme-toggle-btn">
+                                        <i class="fas fa-sun me-2"></i>
+                                        <span class="toggle-text">Switch to Dark Mode</span>
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <!-- DOM Manipulation Demo -->
+                            <div class="feature-item mb-4">
+                                <h5 class="text-gold mb-3">DOM Manipulation</h5>
+                                <p class="mb-3">Dynamically change content and styles using JavaScript.</p>
+                                <div class="dom-demo">
+                                    <div class="demo-box" id="demoBox">
+                                        <h6>Interactive Box</h6>
+                                        <p>Click buttons below to see DOM manipulation in action!</p>
+                                    </div>
+                                    <div class="demo-controls mt-3">
+                                        <button class="btn btn-sm btn-outline-gold me-2" onclick="changeText()">Change Text</button>
+                                        <button class="btn btn-sm btn-outline-gold me-2" onclick="changeColor()">Change Color</button>
+                                        <button class="btn btn-sm btn-outline-gold" onclick="addClass()">Add Animation</button>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Interactive Counter -->
+                            <div class="feature-item mb-4">
+                                <h5 class="text-gold mb-3">Interactive Counter</h5>
+                                <div class="counter-demo">
+                                    <div class="counter-display">
+                                        <span id="counterValue" class="counter-number">0</span>
+                                    </div>
+                                    <div class="counter-controls">
+                                        <button class="btn btn-outline-gold btn-sm" onclick="decrementCounter()">
+                                            <i class="fas fa-minus"></i>
+                                        </button>
+                                        <button class="btn btn-gold btn-sm mx-2" onclick="resetCounter()">Reset</button>
+                                        <button class="btn btn-outline-gold btn-sm" onclick="incrementCounter()">
+                                            <i class="fas fa-plus"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6">
+                        <div class="js-validation">
+                            <h3 class="h4 mb-4">Form Validation</h3>
+                            <p class="mb-3">Real-time form validation with JavaScript feedback:</p>
+                            
+                            <form id="contactForm" class="validation-form" novalidate>
+                                <div class="mb-3">
+                                    <label for="fullName" class="form-label">Full Name *</label>
+                                    <input type="text" class="form-control" id="fullName" name="fullName" required>
+                                    <div class="error-message" id="fullNameError"></div>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Email Address *</label>
+                                    <input type="email" class="form-control" id="email" name="email" required>
+                                    <div class="error-message" id="emailError"></div>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label for="phone" class="form-label">Phone Number</label>
+                                    <input type="tel" class="form-control" id="phone" name="phone">
+                                    <div class="error-message" id="phoneError"></div>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label for="website" class="form-label">Website URL</label>
+                                    <input type="url" class="form-control" id="website" name="website">
+                                    <div class="error-message" id="websiteError"></div>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">Message *</label>
+                                    <textarea class="form-control" id="message" name="message" rows="4" required></textarea>
+                                    <div class="error-message" id="messageError"></div>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="terms" name="terms" required>
+                                        <label class="form-check-label" for="terms">
+                                            I agree to the terms and conditions *
+                                        </label>
+                                        <div class="error-message" id="termsError"></div>
+                                    </div>
+                                </div>
+                                
+                                <button type="submit" class="btn btn-gold">
+                                    <i class="fas fa-paper-plane me-2"></i>Send Message
+                                </button>
+                                
+                                <div class="success-message mt-3" id="successMessage" style="display: none;">
+                                    <i class="fas fa-check-circle text-success me-2"></i>
+                                    Form submitted successfully! Thank you for your message.
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- JavaScript Code Examples -->
+                <div class="row mt-5">
+                    <div class="col-lg-12">
+                        <h3 class="h4 text-center text-gold mb-4">JavaScript Code Examples</h3>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="code-example-container">
+                                    <h6 class="code-title">Event Handling</h6>
+                                    <div class="code-example">
+                                        <pre><code>// Add event listener
+document.getElementById('btn').addEventListener('click', function() {
+    console.log('Button clicked!');
+    this.style.color = '#FFD700';
+});
+
+// Event delegation
+document.addEventListener('click', function(e) {
+    if (e.target.classList.contains('btn')) {
+        e.target.classList.toggle('active');
+    }
+});</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="code-example-container">
+                                    <h6 class="code-title">DOM Manipulation</h6>
+                                    <div class="code-example">
+                                        <pre><code>// Select elements
+const element = document.querySelector('.my-element');
+
+// Change content
+element.textContent = 'New content!';
+element.innerHTML = '&lt;span&gt;HTML content&lt;/span&gt;';
+
+// Modify styles
+element.style.backgroundColor = '#FFD700';
+element.classList.add('active');
+
+// Create new elements
+const newDiv = document.createElement('div');
+newDiv.textContent = 'Dynamic content';
+document.body.appendChild(newDiv);</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
 
         <!-- Contact Section -->
-        <section id="contact" class="section">
-            <!-- Content will be added here -->
+        <section id="contact" class="section bg-dark text-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12 text-center mb-5">
+                        <h2 class="display-5 fw-bold text-gold mb-3">Get In Touch</h2>
+                        <p class="lead">Ready to bring your ideas to life? Let's collaborate!</p>
+                    </div>
+                </div>
+                
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="contact-info text-center">
+                            <div class="row">
+                                <div class="col-md-4 mb-4">
+                                    <div class="contact-item">
+                                        <i class="fas fa-envelope fa-3x text-gold mb-3"></i>
+                                        <h5>Email</h5>
+                                        <p>your.email@example.com</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4 mb-4">
+                                    <div class="contact-item">
+                                        <i class="fas fa-phone fa-3x text-gold mb-3"></i>
+                                        <h5>Phone</h5>
+                                        <p>+1 (555) 123-4567</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4 mb-4">
+                                    <div class="contact-item">
+                                        <i class="fas fa-map-marker-alt fa-3x text-gold mb-3"></i>
+                                        <h5>Location</h5>
+                                        <p>Your City, Country</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="social-links mt-4">
+                                <h5 class="text-gold mb-3">Follow Me</h5>
+                                <a href="#" class="social-link me-3">
+                                    <i class="fab fa-github fa-2x"></i>
+                                </a>
+                                <a href="#" class="social-link me-3">
+                                    <i class="fab fa-linkedin fa-2x"></i>
+                                </a>
+                                <a href="#" class="social-link me-3">
+                                    <i class="fab fa-twitter fa-2x"></i>
+                                </a>
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-instagram fa-2x"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
     </main>
 

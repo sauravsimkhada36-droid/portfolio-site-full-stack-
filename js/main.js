@@ -385,6 +385,172 @@ document.addEventListener('DOMContentLoaded', function() {
     // Initialize box model
     updateBoxModel();
 
+    // ===== DARK/LIGHT MODE TOGGLE =====
+    
+    const themeToggle = document.getElementById('themeToggle');
+    const toggleText = themeToggle ? themeToggle.querySelector('.toggle-text') : null;
+    const toggleIcon = themeToggle ? themeToggle.querySelector('i') : null;
+    
+    // Check for saved theme preference or default to light mode
+    const savedTheme = localStorage.getItem('theme') || 'light';
+    document.body.classList.toggle('dark-mode', savedTheme === 'dark');
+    updateThemeToggleButton(savedTheme);
+    
+    // Theme toggle functionality
+    if (themeToggle) {
+        themeToggle.addEventListener('click', function() {
+            document.body.classList.toggle('dark-mode');
+            const isDarkMode = document.body.classList.contains('dark-mode');
+            const theme = isDarkMode ? 'dark' : 'light';
+            
+            localStorage.setItem('theme', theme);
+            updateThemeToggleButton(theme);
+        });
+    }
+    
+    function updateThemeToggleButton(theme) {
+        if (toggleText && toggleIcon) {
+            if (theme === 'dark') {
+                toggleText.textContent = 'Switch to Light Mode';
+                toggleIcon.className = 'fas fa-moon me-2';
+            } else {
+                toggleText.textContent = 'Switch to Dark Mode';
+                toggleIcon.className = 'fas fa-sun me-2';
+            }
+        }
+    }
+
+    // ===== FORM VALIDATION =====
+    
+    const contactForm = document.getElementById('contactForm');
+    
+    if (contactForm) {
+        // Real-time validation
+        const formInputs = contactForm.querySelectorAll('input, textarea');
+        
+        formInputs.forEach(input => {
+            input.addEventListener('blur', function() {
+                validateField(this);
+            });
+            
+            input.addEventListener('input', function() {
+                if (this.classList.contains('is-invalid')) {
+                    validateField(this);
+                }
+            });
+        });
+        
+        // Form submission
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            let isValid = true;
+            formInputs.forEach(input => {
+                if (!validateField(input)) {
+                    isValid = false;
+                }
+            });
+            
+            if (isValid) {
+                // Show success message
+                const successMessage = document.getElementById('successMessage');
+                if (successMessage) {
+                    successMessage.style.display = 'block';
+                    
+                    // Reset form after delay
+                    setTimeout(() => {
+                        contactForm.reset();
+                        successMessage.style.display = 'none';
+                        formInputs.forEach(input => {
+                            input.classList.remove('is-valid', 'is-invalid');
+                            const errorElement = document.getElementById(input.name + 'Error');
+                            if (errorElement) {
+                                errorElement.classList.remove('show');
+                            }
+                        });
+                    }, 3000);
+                }
+            }
+        });
+    }
+    
+    function validateField(field) {
+        const value = field.value.trim();
+        const fieldName = field.name;
+        const errorElement = document.getElementById(fieldName + 'Error');
+        let isValid = true;
+        let errorMessage = '';
+        
+        // Required field validation
+        if (field.hasAttribute('required') && !value) {
+            isValid = false;
+            errorMessage = 'This field is required.';
+        }
+        
+        // Email validation
+        if (fieldName === 'email' && value) {
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(value)) {
+                isValid = false;
+                errorMessage = 'Please enter a valid email address.';
+            }
+        }
+        
+        // Phone validation
+        if (fieldName === 'phone' && value) {
+            const phoneRegex = /^[\+]?[1-9][\d]{0,15}$/;
+            if (!phoneRegex.test(value.replace(/[\s\-\(\)]/g, ''))) {
+                isValid = false;
+                errorMessage = 'Please enter a valid phone number.';
+            }
+        }
+        
+        // URL validation
+        if (fieldName === 'website' && value) {
+            try {
+                new URL(value);
+            } catch {
+                isValid = false;
+                errorMessage = 'Please enter a valid URL.';
+            }
+        }
+        
+        // Name validation
+        if (fieldName === 'fullName' && value) {
+            if (value.length < 2) {
+                isValid = false;
+                errorMessage = 'Name must be at least 2 characters long.';
+            }
+        }
+        
+        // Message validation
+        if (fieldName === 'message' && value) {
+            if (value.length < 10) {
+                isValid = false;
+                errorMessage = 'Message must be at least 10 characters long.';
+            }
+        }
+        
+        // Terms validation
+        if (fieldName === 'terms') {
+            if (!field.checked) {
+                isValid = false;
+                errorMessage = 'You must agree to the terms and conditions.';
+            }
+        }
+        
+        // Update field styling and error message
+        field.classList.remove('is-valid', 'is-invalid');
+        field.classList.add(isValid ? 'is-valid' : 'is-invalid');
+        
+        if (errorElement) {
+            errorElement.textContent = errorMessage;
+            errorElement.classList.toggle('show', !isValid);
+        }
+        
+        return isValid;
+    }
+
     // ===== PERFORMANCE OPTIMIZATION =====
     
     // Throttle scroll events for better performance
@@ -428,3 +594,70 @@ window.PortfolioUtils = {
         );
     }
 };
+
+// ===== DOM MANIPULATION FUNCTIONS =====
+
+let counter = 0;
+const colors = ['#FFD700', '#FF6B6B', '#4ECDC4', '#45B7D1', '#96CEB4', '#FFEAA7'];
+let colorIndex = 0;
+
+// DOM Manipulation Demo Functions
+function changeText() {
+    const demoBox = document.getElementById('demoBox');
+    if (demoBox) {
+        const texts = [
+            '<h6>Text Changed!</h6><p>JavaScript can dynamically update content.</p>',
+            '<h6>Another Update!</h6><p>DOM manipulation is powerful and flexible.</p>',
+            '<h6>Interactive Box</h6><p>Click buttons below to see DOM manipulation in action!</p>'
+        ];
+        const randomText = texts[Math.floor(Math.random() * texts.length)];
+        demoBox.innerHTML = randomText;
+    }
+}
+
+function changeColor() {
+    const demoBox = document.getElementById('demoBox');
+    if (demoBox) {
+        demoBox.style.backgroundColor = colors[colorIndex];
+        colorIndex = (colorIndex + 1) % colors.length;
+    }
+}
+
+function addClass() {
+    const demoBox = document.getElementById('demoBox');
+    if (demoBox) {
+        demoBox.classList.add('animate');
+        setTimeout(() => {
+            demoBox.classList.remove('animate');
+        }, 1000);
+    }
+}
+
+// Counter Functions
+function incrementCounter() {
+    counter++;
+    updateCounterDisplay();
+}
+
+function decrementCounter() {
+    counter--;
+    updateCounterDisplay();
+}
+
+function resetCounter() {
+    counter = 0;
+    updateCounterDisplay();
+}
+
+function updateCounterDisplay() {
+    const counterValue = document.getElementById('counterValue');
+    if (counterValue) {
+        counterValue.textContent = counter;
+        
+        // Add animation
+        counterValue.style.transform = 'scale(1.2)';
+        setTimeout(() => {
+            counterValue.style.transform = 'scale(1)';
+        }, 200);
+    }
+}
